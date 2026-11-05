@@ -1,0 +1,23 @@
+## First release
+
+The complete Dolmenwood setting for Foundry VTT: the Player's Book, Campaign Book, Monster Book and Maps Book, linked to an interactive hex map of the wood.
+
+### The books
+- **Player's Book:** the rules as journals as well as the book's equipment, magic, and roll tables.
+- **Campaign Book:** the setting and all 200 hex descriptions, plus NPC, creatures, and every item and roll table from the book.
+- **Monster Book:** every creature as a ready-to-use actor with token artwork.
+- **Includes PDFs:** the Player's Book, Campaign Book, Monster Book, Maps Book, and character sheet.
+
+### Adventures and maps
+- **Pipes on Droomen Knoll:** a short starter adventure for Level 1–2 characters.
+- **Referee Hex Map (Interactive):** the Referee's map of Dolmenwood.
+- **Player Hex Map (Interactive):** a blank map for the players that you reveal as they explore.
+- **Settlement Maps:** unlabelled maps of all twelve major settlements.
+
+### Referee tools
+- **Referee Map Tools:** easily view the location of every major location on the Referee Hex Map.
+- **Player Map Tools:** reveal hexes to your players, and individually pick which roads, sites, shrines, standing stones, ley lines, fungi, herbs and fairy roads they find.
+- **Wilderness encounters:** roll an encounter for the current hex taking into account its relevant details.
+- **Guided tours** of the Player Map Tools and Referee Map Tools, which can be triggered from Tour Management in the sidebar.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d12be1f9-ce07-4417-be18-c43ef3cd154e" />

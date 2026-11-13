@@ -1,3 +1,12 @@
+## Version 1.3.3
+- **Horses:** the six Player's Book breeds are now Horse actors using the horse token: Charger, Dapple-Doff, Hop-Clopper, Mule, Prigwort Prancer and Yellow-Flank.
+- **Folders:** hounds and horses sit in their own subfolders of the Monster Book actors.
+- **Links:** hounds and horses link to their actors in the Player's Book, Campaign Book, Monster Book and the Referee map.
+- **Ammunition:** arrows, quarrels and sling stones are marked as ammunition, for the system's ammunition use.
+- **Player View:** stays on through scene changes and reloads, and applies only to the Player Hex Map.
+- **Wilderness encounter for the system:** the module fills the system's encounter slot with its roll and the selected hex's chance.
+- **Requires** system 2.1.5 (NecroticGnome/dolmenwood-foundry-system#135).
+
 ## Version 1.3.2
   - Replaced the *Player Map Tools* and *Referee Map Tools* buttons with a single *Map Tools* toggle.
   - *Select Hex* tool is now also available from the *Referee Hex Map* (selection is shared between maps).

@@ -1,3 +1,14 @@
+## Version 1.4.0
+- **Containers and consumables:** backpacks, sacks, belt pouches, chests and caskets are Container items. Rations, oil flasks, holy water and firewood are Consumables.
+- **Bundles:** arrows, candles, torches and other bundled items store their weight per unit, so a stack weighs the right amount.
+- **Monster Book:** added the missing powers of the Sprites, Witches and frost elves, the lost morale, lair and encounter qualifiers, and the Nutcap's dart ranges. Creatures use the book's alignments (*Any*, *Neutral or Chaotic*, *By Season*).
+- **New actors:** the Kilnling, Bloblet, Animated Tree, Everyday Mortal and the 27 sample adventurers (Levels 1, 3 and 5 of each class), in a new Adventurers folder.
+- **Campaign Book NPCs:** gear, spells, stats and powers now follow the Campaign Book instead of the Monster Book's sample adventurers. Includes King Capricorn, the Witches, the Audrunes, Celenia, Red Gwen, Sir Tegwyn and many others.
+- **Items:** gear slots, costs and weights corrected (heavy armour, longbow, staff, sling stones, torches, crystal ball). New items: the 10 named spell books, 33 beverages, horse and hound feed, and dog armour.
+- **Roll tables:** new Trade Goods, Nyfward Monster Activities, Mossling Knacks, Moon Signs and other missing tables. Fixed links and weights. Removed the duplicate Human Beliefs table.
+- **Wilderness encounters:** creatures the book lists with no lair no longer roll for one.
+- **Requires** system 2.2.0.
+
 ## Version 1.3.3
 - **Horses:** the six Player's Book breeds are now Horse actors using the horse token: Charger, Dapple-Doff, Hop-Clopper, Mule, Prigwort Prancer and Yellow-Flank.
 - **Folders:** hounds and horses sit in their own subfolders of the Monster Book actors.

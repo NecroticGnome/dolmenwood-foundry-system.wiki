@@ -16,7 +16,7 @@ Requires Dolmenwood system 2.3.0 or later.
 - Settlement maps need to be reimported to apply the note placement change.
 - Your existing world Actors will automatically be migrated to include their treasure data.
 
-<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/a2034b52-c7db-4004-bc55-a53ef8177e0f" />
+<img alt="image" src="https://github.com/user-attachments/assets/a2034b52-c7db-4004-bc55-a53ef8177e0f" />
 
 ## Version 1.4.0
 - **Containers and consumables:** backpacks, sacks, belt pouches, chests and caskets are Container items. Rations, oil flasks, holy water and firewood are Consumables.

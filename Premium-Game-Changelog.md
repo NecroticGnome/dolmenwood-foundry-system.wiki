@@ -1,3 +1,23 @@
+## Version 1.5.0
+
+Requires Dolmenwood system 2.3.0 or later.
+
+### New
+- **Rollable treasure for every creature:** Monster Book and Campaign Book creatures now come with their hoards set up. Roll one from the dice button beside *Hoard* on the creature's Notes tab.
+- **Treasure codes everywhere:** C1–C12, R1–R12 and M1–M12 in the books' tables and journals are now links that roll that treasure.
+- **Scrolls and books:** protection, control, cursed and spell scrolls and spell books rolled as treasure link to their items.
+- **Trinkets and comestibles** (optional, Monster Book rule): turn on the setting to get a button beside a sentient creature's *Possessions* for its 2-in-6 chance of a trinket, pipeleaf or herb.
+- **Linked roll tables:** table results that say to roll on another table now roll it for you (Nyfward special encounters, the Barrow Bog crypts, Odd Encounters at night).
+
+### Fixes
+- **Settlement Maps** have their notes placement fixed.
+
+### Upgrading / Migration
+- Settlement maps need to be reimported to apply the note placement change.
+- Your existing world Actors will automatically be migrated to include their treasure data.
+
+<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/a2034b52-c7db-4004-bc55-a53ef8177e0f" />
+
 ## Version 1.4.0
 - **Containers and consumables:** backpacks, sacks, belt pouches, chests and caskets are Container items. Rations, oil flasks, holy water and firewood are Consumables.
 - **Bundles:** arrows, candles, torches and other bundled items store their weight per unit, so a stack weighs the right amount.

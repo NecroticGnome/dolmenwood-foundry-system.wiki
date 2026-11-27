@@ -1,3 +1,13 @@
+## Version 1.6.0
+
+### New
+- **Vehicles:** Cart, Wagon, Barge, Canoe, Fishing Boat, Rowing Boat, Raft and Makeshift Raft have been added.
+- **Horse gear:** Horse Barding (+2 AC), Riding Saddle and Bridle, Pack Saddle and Bridle, and Riding Saddle Bags (holds 500 coins of weight), plus an Unarmoured armour item have been added.
+- **Linked journals:** items and actors named in the book journals now link to their compendium entries.
+
+### Fixes
+- **Roll tables on Foundry v13:** results that contain a table now show their details instead of a blank row. Affected tables include the name tables, Moon Signs, trade goods, beverages, Treasure Hoard and the magic item tables. V14 was not impacted.
+
 ## Version 1.5.0
 
 Requires Dolmenwood system 2.3.0 or later.

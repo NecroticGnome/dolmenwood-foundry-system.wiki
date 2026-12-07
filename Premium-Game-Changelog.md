@@ -1,3 +1,9 @@
+## Version 1.6.1
+
+### Fixes
+
+-  Selected Hex: when it follows a token on one hex map, the other hex map now keeps up with the token instead of lagging one hex behind.
+
 ## Version 1.6.0
 
 ### New

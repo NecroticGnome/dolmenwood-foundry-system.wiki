@@ -11,6 +11,7 @@ A weird crypt-crawl adventure designed for characters of Level 4–6. Requires D
 - Maps with monster tokens, walls and lighting pre-assembled, ready for immediate play.
 - Full PDF of the adventure is included for access within the Foundry VTT compendium or via your filesystem.
 
+
 ## Emelda's Song
 - Adjusted the size and position of side art.
 
@@ -32,6 +33,8 @@ An adventure of infiltration and intrigue designed for characters of Level 2–4
 - Maps with monster tokens, walls and lighting pre-assembled, ready for immediate play.
 - Full PDF of the adventure is included for access within the Foundry VTT compendium or via your filesystem.
 
+[Buy on the Foundry VTT Store](https://www.foundryvtt.store/products/dolmenwood-emeldas-song)
+
 ## Winter's Daughter - New Release
 
 <img width="200" alt="Winter's Daughter cover" src="https://raw.githubusercontent.com/NecroticGnome/dolmenwood-foundry-system/main/listing/winters-daughter-cover.webp" />
@@ -42,3 +45,5 @@ A romantic fairy tale adventure designed for characters of Level 1–3.
 
 - Maps with monster tokens and walls pre-assembled, ready for immediate play.
 - Full PDF of the adventure is included for access within the Foundry VTT compendium or via your filesystem.
+
+[Buy on the Foundry VTT Store](https://www.foundryvtt.store/products/dolmenwood-winters-daughter)

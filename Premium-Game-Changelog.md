@@ -1,3 +1,13 @@
+## Version 1.7.0
+
+Requires Dolmenwood system 2.7.0 or later.
+
+### New
+- **Items cast spells:** added spells to the Helm of Teleportation and the Amulet of Refraction. Each is configured with 1 charge (for their once-a-day or once-a-week use). Reset the charge manually when appropriate.
+
+### Changed
+- **[Player's Book errata](https://necroticgnome.com/pages/product-errata) (September 2026 printing):** content has been updated to reflect the updated Player's Book. The included Player's Book PDF is also updated to the September 2026 version.
+
 ## Version 1.6.1
 
 ### Fixes
